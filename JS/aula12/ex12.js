@@ -1,5 +1,3 @@
-/*Código escrito por amor.
-Por ela. Pela nossa vida. Pelo futuro.*/
 var h = new Date().getHours()
 console.log(`Agora são exatamente ${h} horas`)
 if (h < 6) {

@@ -1,5 +1,3 @@
-/*Código escrito por amor.
-Por ela. Pela nossa vida. Pelo futuro.*/
 var a = new Date().getDay()
 switch (a) {
     case 0:
