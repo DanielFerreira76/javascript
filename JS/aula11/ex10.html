@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 10</title>
+</head>
+<body>
+    <h1>Teste de Velocidade</h1>
+    <p>Velocidade do carro: <input type="number" name="txtv" id="txtv"> km/h <input type="button" value="verificar" onclick="calcular()"></p>
+    <div id="res"></div>
+    <script>
+        function calcular() {
+            var txtv = window.document.querySelector('input#txtv')
+            var v = Number(txtv.value)
+            var res = window.document.querySelector('div#res')
+            res.innerHTML = (`<p>A velocidade do carro é de <strong>${v}km/h</strong>`)
+            if (v > 60) {
+                res.innerHTML += ('<p>A velocidade excede o limite de <strong>60km/h</strong>, você foi multado!</p>')
+            }
+            res.innerHTML += ('<p>Dirija com segurança!</p>')
+        }
+    </script>
+</body>
+</html>
+<!--Código escrito por amor. Por ela. Pela nossa vida. Pelo futuro.-->

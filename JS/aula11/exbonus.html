@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bônus</title>
+</head>
+<body>
+    <h1>Teste de Nacionalidade</h1>
+    <p>Seu país de origem:<input type="text" id="p"><input type="button" value="Verificar" onclick="ver()"></p>
+    <div id="nac"></div>
+    <script>
+        function ver() {
+            var p = document.querySelector('#p').value
+            var nac = document.querySelector('#nac')
+            nac.innerHTML = `<p>Você vive em ${p}</p>`
+            if (p.toLowerCase() === 'brasil') {
+                nac.innerHTML += `<p>Você é brasileiro!</p>`
+            } else {
+                nac.innerHTML += `<p>Você é estrangeiro!</p>`
+            }
+        }
+    </script>
+</body>
+</html>
+<!--Código escrito por amor. Por ela. Pela nossa vida. Pelo futuro.-->
